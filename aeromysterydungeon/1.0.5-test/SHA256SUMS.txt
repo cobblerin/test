@@ -1,0 +1,1 @@
+423c33e796d1b11b35b1617a8f70089ee78f26c139aa6a69dd11880ea3b7f3ef  AeroMysteryDungeon-Server-1.0.5-test-Fabric-Cobblemon1.8.4.jar
