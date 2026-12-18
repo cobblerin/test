@@ -1,0 +1,2 @@
+fb5b9424fca52c5a0e34132b24f459d834725db3939d3b9207c6edc7c2987e1d  AeroMysteryDungeon-Client-1.0.14-Fabric-Cobblemon1.8.4.jar
+ab46cc1d9d208059879c29891f8dfe6a5c272216fd58492c597152b4803c90fe  AeroMysteryDungeon-Server-1.0.14-Fabric-Cobblemon1.8.4.jar
