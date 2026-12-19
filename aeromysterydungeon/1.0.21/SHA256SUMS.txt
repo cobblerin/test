@@ -1,0 +1,2 @@
+3ba5cea0cc6282fab5d8c86089d1ef8824283beef34744be79b84d6098687bd6  AeroMysteryDungeon-Client-1.0.21-Fabric-Cobblemon1.8.4.jar
+ad8238e0739f625205575ba1b8bcb0051d78a8434ca3849a18f0985ff86352f7  AMD-Client-1.0.21.zip
