@@ -1,0 +1,1 @@
+dc9a3e526594fc705b48cd421400a53996d20dbd421ecde88adcd43e7df34a61  strata-1.1.0-fabric-1.21.1.jar
